@@ -8,7 +8,7 @@ quantum machine learning building blocks.
 ## Installation
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/CadenAP210/quantum_simulator.git
 cd quantum_simulator
 pip install -e ".[dev]"
 ```
